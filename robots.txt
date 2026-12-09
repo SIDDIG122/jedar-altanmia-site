@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jedar-altanmia.netlify.app/sitemap.xml
